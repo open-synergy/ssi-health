@@ -19,7 +19,7 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [ssi_health](ssi_health/) | 14.0.1.3.0 |  | Health
-[ssi_partner_health](ssi_partner_health/) | 14.0.1.3.1 |  | Partner Health
+[ssi_partner_health](ssi_partner_health/) | 14.0.1.3.2 |  | Partner Health
 
 [//]: # (end addons)
 
