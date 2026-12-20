@@ -140,3 +140,243 @@ scenarios:
           height:
             type: "value"
             expected: 160.0
+
+  - name: "Inline Cache Order - Height Older Inserted First"
+    steps:
+      - step: "Create partner with older height inserted before the newer one"
+        action: "create"
+        model: "res.partner"
+        save_as: "inline_partner"
+        values:
+          name: "Inline Partner Height"
+          is_company: false
+          height_ids:
+            - - 0
+              - 0
+              - date: 2024-01-01
+                value: 140.0
+            - - 0
+              - 0
+              - date: 2024-06-01
+                value: 150.0
+      - step: "Assert newest height wins over insertion order"
+        action: "assert"
+        target: "inline_partner"
+        refresh: true
+        asserts:
+          height:
+            type: "value"
+            expected: 150.0
+
+  - name: "Inline Cache Order - Weight Older Inserted First"
+    steps:
+      - step: "Create partner with older weight inserted before the newer one"
+        action: "create"
+        model: "res.partner"
+        save_as: "inline_partner"
+        values:
+          name: "Inline Partner Weight"
+          is_company: false
+          weight_ids:
+            - - 0
+              - 0
+              - date: 2024-01-01
+                value: 30.5
+            - - 0
+              - 0
+              - date: 2024-06-01
+                value: 35.25
+      - step: "Assert newest weight wins over insertion order"
+        action: "assert"
+        target: "inline_partner"
+        refresh: true
+        asserts:
+          weight:
+            type: "value"
+            expected: 35.25
+
+  - name: "Inline Cache Order - Head Circumference Older Inserted First"
+    steps:
+      - step:
+          "Create partner with older head_circumference inserted before the newer one"
+        action: "create"
+        model: "res.partner"
+        save_as: "inline_partner"
+        values:
+          name: "Inline Partner Head Circumference"
+          is_company: false
+          head_circumference_ids:
+            - - 0
+              - 0
+              - date: 2024-01-01
+                value: 48.5
+            - - 0
+              - 0
+              - date: 2024-06-01
+                value: 50.0
+      - step: "Assert newest head_circumference wins over insertion order"
+        action: "assert"
+        target: "inline_partner"
+        refresh: true
+        asserts:
+          head_circumference:
+            type: "value"
+            expected: 50.0
+
+  - name: "Inline Cache Order - Height Newer Inserted First"
+    steps:
+      - step: "Create partner with newer height inserted before the older one"
+        action: "create"
+        model: "res.partner"
+        save_as: "inline_partner"
+        values:
+          name: "Inline Partner Height New First"
+          is_company: false
+          height_ids:
+            - - 0
+              - 0
+              - date: 2024-06-01
+                value: 150.0
+            - - 0
+              - 0
+              - date: 2024-01-01
+                value: 140.0
+      - step: "Assert height is independent of insertion order"
+        action: "assert"
+        target: "inline_partner"
+        refresh: true
+        asserts:
+          height:
+            type: "value"
+            expected: 150.0
+
+  - name: "Inline Same Date - Greater Id Wins"
+    steps:
+      - step: "Create partner with two heights on the same date"
+        action: "create"
+        model: "res.partner"
+        save_as: "inline_partner"
+        values:
+          name: "Inline Partner Same Date"
+          is_company: false
+          height_ids:
+            - - 0
+              - 0
+              - date: 2024-03-01
+                value: 140.0
+            - - 0
+              - 0
+              - date: 2024-03-01
+                value: 150.0
+      - step: "Assert the height created later (greater id) wins"
+        action: "assert"
+        target: "inline_partner"
+        refresh: true
+        asserts:
+          height:
+            type: "value"
+            expected: 150.0
+
+  - name: "Inline Partner Without Measurement"
+    steps:
+      - step: "Create partner without any measurement"
+        action: "create"
+        model: "res.partner"
+        save_as: "inline_partner"
+        values:
+          name: "Inline Partner No Measurement"
+          is_company: false
+      - step: "Assert all measurements are zero"
+        action: "assert"
+        target: "inline_partner"
+        refresh: true
+        asserts:
+          height:
+            type: "value"
+            expected: 0.0
+          weight:
+            type: "value"
+            expected: 0.0
+          head_circumference:
+            type: "value"
+            expected: 0.0
+
+  - name: "Inline Partner With Exactly One Measurement"
+    steps:
+      - step: "Create partner with a single height"
+        action: "create"
+        model: "res.partner"
+        save_as: "inline_partner"
+        values:
+          name: "Inline Partner Single"
+          is_company: false
+          height_ids:
+            - - 0
+              - 0
+              - date: 2024-01-01
+                value: 150.0
+      - step: "Assert the single height is used as is"
+        action: "assert"
+        target: "inline_partner"
+        refresh: true
+        asserts:
+          height:
+            type: "value"
+            expected: 150.0
+
+  - name: "Inline Write Adds Newer Measurement Later"
+    steps:
+      - step: "Create partner with an older height"
+        action: "create"
+        model: "res.partner"
+        save_as: "inline_partner"
+        values:
+          name: "Inline Partner Write"
+          is_company: false
+          height_ids:
+            - - 0
+              - 0
+              - date: 2024-01-01
+                value: 140.0
+      - step: "Assert the older height is used initially"
+        action: "assert"
+        target: "inline_partner"
+        refresh: true
+        asserts:
+          height:
+            type: "value"
+            expected: 140.0
+      - step: "Add a newer height inline on the existing partner"
+        action: "write"
+        target: "inline_partner"
+        values:
+          height_ids:
+            - - 0
+              - 0
+              - date: 2024-06-01
+                value: 150.0
+      - step: "Assert the newer height now wins"
+        action: "assert"
+        target: "inline_partner"
+        refresh: true
+        asserts:
+          height:
+            type: "value"
+            expected: 150.0
+
+  - name: "Inline Measurement With Non Positive Value Is Rejected"
+    steps:
+      - step: "Create partner with a zero height inline must be rejected"
+        action: "create"
+        model: "res.partner"
+        expect_error:
+          type: "UserError"
+          message_contains: "greater than zero"
+        values:
+          name: "Inline Partner Invalid"
+          is_company: false
+          height_ids:
+            - - 0
+              - 0
+              - date: 2024-01-01
+                value: 0.0
