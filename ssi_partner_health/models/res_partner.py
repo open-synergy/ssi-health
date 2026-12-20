@@ -2,6 +2,8 @@
 # Copyright 2026 PT. Simetri Sinergi Indonesia
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
+from datetime import date
+
 from odoo import api, fields, models
 
 
@@ -120,18 +122,22 @@ class ResPartner(models.Model):
     def _compute_height(self):
         """Set the value of the most recent height measurement.
 
-        The latest measurement is the one with the newest date; the
-        highest id breaks a tie on the same date. The records are
-        sorted explicitly because the One2many cache follows insertion
-        order, not ``_order``, until the records are flushed.
+        The latest measurement is the one with the newest date. On the
+        same date, a record that is not saved yet beats a saved one,
+        then the highest id wins; among unsaved records the last one
+        added wins. The records are sorted explicitly because the
+        One2many cache follows insertion order, not ``_order``, until
+        the records are flushed. The record id is not used in the key
+        directly because it is a ``NewId`` in a form, and ``NewId``
+        cannot be ordered in Odoo 14.
 
         :return: nothing; assigns ``height``
         """
         for record in self:
             result = 0.0
             latest = record.height_ids.sorted(
-                key=lambda r: (r.date, r.id), reverse=True
-            )[:1]
+                key=lambda r: (r.date or date.min, not r._origin, r._origin.id or 0)
+            )[-1:]
             if latest:
                 result = latest.value
             record.height = result
@@ -144,18 +150,22 @@ class ResPartner(models.Model):
     def _compute_weight(self):
         """Set the value of the most recent weight measurement.
 
-        The latest measurement is the one with the newest date; the
-        highest id breaks a tie on the same date. The records are
-        sorted explicitly because the One2many cache follows insertion
-        order, not ``_order``, until the records are flushed.
+        The latest measurement is the one with the newest date. On the
+        same date, a record that is not saved yet beats a saved one,
+        then the highest id wins; among unsaved records the last one
+        added wins. The records are sorted explicitly because the
+        One2many cache follows insertion order, not ``_order``, until
+        the records are flushed. The record id is not used in the key
+        directly because it is a ``NewId`` in a form, and ``NewId``
+        cannot be ordered in Odoo 14.
 
         :return: nothing; assigns ``weight``
         """
         for record in self:
             result = 0.0
             latest = record.weight_ids.sorted(
-                key=lambda r: (r.date, r.id), reverse=True
-            )[:1]
+                key=lambda r: (r.date or date.min, not r._origin, r._origin.id or 0)
+            )[-1:]
             if latest:
                 result = latest.value
             record.weight = result
@@ -168,18 +178,22 @@ class ResPartner(models.Model):
     def _compute_head_circumference(self):
         """Set the value of the most recent head circumference entry.
 
-        The latest measurement is the one with the newest date; the
-        highest id breaks a tie on the same date. The records are
-        sorted explicitly because the One2many cache follows insertion
-        order, not ``_order``, until the records are flushed.
+        The latest measurement is the one with the newest date. On the
+        same date, a record that is not saved yet beats a saved one,
+        then the highest id wins; among unsaved records the last one
+        added wins. The records are sorted explicitly because the
+        One2many cache follows insertion order, not ``_order``, until
+        the records are flushed. The record id is not used in the key
+        directly because it is a ``NewId`` in a form, and ``NewId``
+        cannot be ordered in Odoo 14.
 
         :return: nothing; assigns ``head_circumference``
         """
         for record in self:
             result = 0.0
             latest = record.head_circumference_ids.sorted(
-                key=lambda r: (r.date, r.id), reverse=True
-            )[:1]
+                key=lambda r: (r.date or date.min, not r._origin, r._origin.id or 0)
+            )[-1:]
             if latest:
                 result = latest.value
             record.head_circumference = result
