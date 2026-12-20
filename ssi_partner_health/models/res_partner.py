@@ -118,8 +118,23 @@ class ResPartner(models.Model):
         "height_ids.value",
     )
     def _compute_height(self):
+        """Set the value of the most recent height measurement.
+
+        The latest measurement is the one with the newest date; the
+        highest id breaks a tie on the same date. The records are
+        sorted explicitly because the One2many cache follows insertion
+        order, not ``_order``, until the records are flushed.
+
+        :return: nothing; assigns ``height``
+        """
         for record in self:
-            record.height = record.height_ids[0].value if record.height_ids else 0.0
+            result = 0.0
+            latest = record.height_ids.sorted(
+                key=lambda r: (r.date, r.id), reverse=True
+            )[:1]
+            if latest:
+                result = latest.value
+            record.height = result
 
     @api.depends(
         "weight_ids",
@@ -127,8 +142,23 @@ class ResPartner(models.Model):
         "weight_ids.value",
     )
     def _compute_weight(self):
+        """Set the value of the most recent weight measurement.
+
+        The latest measurement is the one with the newest date; the
+        highest id breaks a tie on the same date. The records are
+        sorted explicitly because the One2many cache follows insertion
+        order, not ``_order``, until the records are flushed.
+
+        :return: nothing; assigns ``weight``
+        """
         for record in self:
-            record.weight = record.weight_ids[0].value if record.weight_ids else 0.0
+            result = 0.0
+            latest = record.weight_ids.sorted(
+                key=lambda r: (r.date, r.id), reverse=True
+            )[:1]
+            if latest:
+                result = latest.value
+            record.weight = result
 
     @api.depends(
         "head_circumference_ids",
@@ -136,12 +166,23 @@ class ResPartner(models.Model):
         "head_circumference_ids.value",
     )
     def _compute_head_circumference(self):
+        """Set the value of the most recent head circumference entry.
+
+        The latest measurement is the one with the newest date; the
+        highest id breaks a tie on the same date. The records are
+        sorted explicitly because the One2many cache follows insertion
+        order, not ``_order``, until the records are flushed.
+
+        :return: nothing; assigns ``head_circumference``
+        """
         for record in self:
-            record.head_circumference = (
-                record.head_circumference_ids[0].value
-                if record.head_circumference_ids
-                else 0.0
-            )
+            result = 0.0
+            latest = record.head_circumference_ids.sorted(
+                key=lambda r: (r.date, r.id), reverse=True
+            )[:1]
+            if latest:
+                result = latest.value
+            record.head_circumference = result
 
     @api.depends(
         "health_provider_ids",
