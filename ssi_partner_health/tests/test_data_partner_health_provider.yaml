@@ -31,6 +31,28 @@ setup:
       values:
         name: "Test Health Facility"
         is_company: true
+    - step: "Create second organization provider"
+      action: "create"
+      model: "res.partner"
+      save_as: "facility2"
+      values:
+        name: "Second Health Facility"
+        is_company: true
+    - step: "Create health user for form scenarios"
+      action: "create"
+      model: "res.users"
+      save_as: "health_user"
+      context:
+        no_reset_password: true
+      values:
+        name: "Provider Form User"
+        login: "EVAL: 'provider_form_user_%d' % env['res.users'].search_count([])"
+        groups_id:
+          - - 6
+            - 0
+            - - "REF: base.group_user"
+              - "REF: base.group_partner_manager"
+              - "REF: ssi_partner_health.partner_health_group"
     - step: "Create provider role"
       action: "create"
       model: "health.provider_role"
@@ -144,6 +166,148 @@ scenarios:
           family_doctor_id:
             type: "value"
             operator: "is_falsy"
+
+  - name: "Positive - Two Unsaved Individuals On Same Sequence In Form"
+    steps:
+      - step: "Open new contact form and add two doctors on the same sequence"
+        action: "form"
+        model: "res.partner"
+        as_user: "health_user"
+        save_as: "new_partner"
+        ops:
+          - set: {name: "Form Partner Two Doctors"}
+          - new:
+              field: "health_provider_ids"
+              values:
+                provider_id: "REC: doctor"
+                sequence: 10
+          - new:
+              field: "health_provider_ids"
+              values:
+                provider_id: "REC: doctor2"
+                sequence: 10
+          - assert:
+              family_doctor_id:
+                type: "m2o"
+                expected: "REC: doctor"
+      - step: "Assert family doctor on the saved contact"
+        action: "assert"
+        target: "new_partner"
+        asserts:
+          family_doctor_id:
+            type: "m2o"
+            expected: "REC: doctor"
+
+  - name: "Positive - Two Unsaved Organizations On Same Sequence In Form"
+    steps:
+      - step: "Open new contact form and add two facilities on the same sequence"
+        action: "form"
+        model: "res.partner"
+        as_user: "health_user"
+        save_as: "new_partner"
+        ops:
+          - set: {name: "Form Partner Two Facilities"}
+          - new:
+              field: "health_provider_ids"
+              values:
+                provider_id: "REC: facility"
+                sequence: 10
+          - new:
+              field: "health_provider_ids"
+              values:
+                provider_id: "REC: facility2"
+                sequence: 10
+          - assert:
+              health_facility_id:
+                type: "m2o"
+                expected: "REC: facility"
+      - step: "Assert health facility on the saved contact"
+        action: "assert"
+        target: "new_partner"
+        asserts:
+          health_facility_id:
+            type: "m2o"
+            expected: "REC: facility"
+
+  - name: "Positive - Unsaved Row Does Not Displace Saved Row On Same Sequence"
+    steps:
+      - step: "Save a doctor row"
+        action: "create"
+        model: "partner.health_provider"
+        values:
+          partner_id: "REC: partner.id"
+          provider_id: "REC: doctor.id"
+          sequence: 10
+      - step: "Save a facility row"
+        action: "create"
+        model: "partner.health_provider"
+        values:
+          partner_id: "REC: partner.id"
+          provider_id: "REC: facility.id"
+          sequence: 10
+      - step: "Open the contact form and add a second doctor and facility"
+        action: "form"
+        target: "partner"
+        as_user: "health_user"
+        ops:
+          - new:
+              field: "health_provider_ids"
+              values:
+                provider_id: "REC: doctor2"
+                sequence: 10
+          - new:
+              field: "health_provider_ids"
+              values:
+                provider_id: "REC: facility2"
+                sequence: 10
+          - assert:
+              family_doctor_id:
+                type: "m2o"
+                expected: "REC: doctor"
+              health_facility_id:
+                type: "m2o"
+                expected: "REC: facility"
+      - step: "Assert saved rows keep their rank after saving"
+        action: "assert"
+        target: "partner"
+        asserts:
+          family_doctor_id:
+            type: "m2o"
+            expected: "REC: doctor"
+          health_facility_id:
+            type: "m2o"
+            expected: "REC: facility"
+
+  - name: "Positive - Unsaved Row With Lower Sequence Wins In Form"
+    steps:
+      - step: "Save a doctor row"
+        action: "create"
+        model: "partner.health_provider"
+        values:
+          partner_id: "REC: partner.id"
+          provider_id: "REC: doctor.id"
+          sequence: 10
+      - step: "Open the contact form and add a doctor with a lower sequence"
+        action: "form"
+        target: "partner"
+        as_user: "health_user"
+        ops:
+          - new:
+              field: "health_provider_ids"
+              values:
+                provider_id: "REC: doctor2"
+                sequence: 5
+          - assert:
+              family_doctor_id:
+                type: "m2o"
+                expected: "REC: doctor2"
+      - step: "Assert the new doctor stays family doctor after saving"
+        action: "assert"
+        target: "partner"
+        asserts:
+          family_doctor_id:
+            type: "m2o"
+            expected: "REC: doctor2"
 
   - name: "Cascade - Deleting Partner Removes Provider Row"
     steps:
