@@ -207,13 +207,26 @@ class ResPartner(models.Model):
     def _compute_family_doctor_id(self):
         """Set the top-ranked individual provider as family doctor.
 
+        Rows are ranked by ``sequence``. On the same sequence, a row
+        that is not saved yet comes after a saved one, then the
+        lowest id wins; among unsaved rows the first one added wins.
+        The record id is not used in the key directly because it is
+        a ``NewId`` in a form, and ``NewId`` cannot be ordered in
+        Odoo 14. Saved rows keep the order they have after saving.
+
         :return: nothing; assigns ``family_doctor_id``
         """
         for record in self:
             result = False
             candidates = record.health_provider_ids.filtered(
                 lambda line: not line.provider_id.is_company
-            ).sorted(key=lambda line: (line.sequence, line.id))
+            ).sorted(
+                key=lambda line: (
+                    line.sequence,
+                    not line._origin,
+                    line._origin.id or 0,
+                )
+            )
             if candidates:
                 result = candidates[:1].provider_id
             record.family_doctor_id = result
@@ -227,13 +240,26 @@ class ResPartner(models.Model):
     def _compute_health_facility_id(self):
         """Set the top-ranked organization provider as facility.
 
+        Rows are ranked by ``sequence``. On the same sequence, a row
+        that is not saved yet comes after a saved one, then the
+        lowest id wins; among unsaved rows the first one added wins.
+        The record id is not used in the key directly because it is
+        a ``NewId`` in a form, and ``NewId`` cannot be ordered in
+        Odoo 14. Saved rows keep the order they have after saving.
+
         :return: nothing; assigns ``health_facility_id``
         """
         for record in self:
             result = False
             candidates = record.health_provider_ids.filtered(
                 lambda line: line.provider_id.is_company
-            ).sorted(key=lambda line: (line.sequence, line.id))
+            ).sorted(
+                key=lambda line: (
+                    line.sequence,
+                    not line._origin,
+                    line._origin.id or 0,
+                )
+            )
             if candidates:
                 result = candidates[:1].provider_id
             record.health_facility_id = result
