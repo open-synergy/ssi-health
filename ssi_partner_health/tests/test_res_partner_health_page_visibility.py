@@ -48,6 +48,13 @@ class TestResPartnerHealthPageVisibility(YamlTransactionCase):
         "health_provider_ids",
     )
 
+    # Summary fields that the form arch carries inside the page. The
+    # other three summary fields are not part of the arch.
+    SUMMARY_FIELDS_IN_ARCH = (
+        "family_doctor_id",
+        "health_facility_id",
+    )
+
     def _get_form_arch(self, user):
         """Return the contact form arch as rendered for a user.
 
@@ -80,6 +87,11 @@ class TestResPartnerHealthPageVisibility(YamlTransactionCase):
                 arch.xpath("//field[@name='%s']" % field_name),
                 "%s must not be in the arch" % field_name,
             )
+        for field_name in self.SUMMARY_FIELDS_IN_ARCH:
+            self.assertFalse(
+                arch.xpath("//field[@name='%s']" % field_name),
+                "%s must not be in the arch" % field_name,
+            )
 
     def test_page_visible_with_group(self):
         """The page is visible and its O2M fields are present.
@@ -92,6 +104,11 @@ class TestResPartnerHealthPageVisibility(YamlTransactionCase):
         self.assertEqual(len(pages), 1)
         self.assertNotEqual(pages[0].get("invisible"), "1")
         for field_name in self.O2M_FIELDS:
+            self.assertTrue(
+                arch.xpath("//field[@name='%s']" % field_name),
+                "%s must be in the arch" % field_name,
+            )
+        for field_name in self.SUMMARY_FIELDS_IN_ARCH:
             self.assertTrue(
                 arch.xpath("//field[@name='%s']" % field_name),
                 "%s must be in the arch" % field_name,

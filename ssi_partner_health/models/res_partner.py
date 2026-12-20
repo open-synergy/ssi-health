@@ -64,6 +64,7 @@ class ResPartner(models.Model):
         help="Health care providers recorded for this contact.",
     )
     family_doctor_id = fields.Many2one(
+        groups="ssi_partner_health.partner_health_group",
         string="Family Doctor",
         comodel_name="res.partner",
         compute="_compute_family_doctor_id",
@@ -73,6 +74,7 @@ class ResPartner(models.Model):
         "lowest Sequence in Health Providers.",
     )
     health_facility_id = fields.Many2one(
+        groups="ssi_partner_health.partner_health_group",
         string="Health Facility",
         comodel_name="res.partner",
         compute="_compute_health_facility_id",
@@ -82,6 +84,7 @@ class ResPartner(models.Model):
         "the lowest Sequence in Health Providers.",
     )
     height = fields.Float(
+        groups="ssi_partner_health.partner_health_group",
         string="Height (cm)",
         compute="_compute_height",
         store=True,
@@ -90,6 +93,7 @@ class ResPartner(models.Model):
         "entry in the height history. 0.0 if no measurement is recorded.",
     )
     weight = fields.Float(
+        groups="ssi_partner_health.partner_health_group",
         string="Weight (kg)",
         compute="_compute_weight",
         store=True,
@@ -98,6 +102,7 @@ class ResPartner(models.Model):
         "entry in the weight history. 0.0 if no measurement is recorded.",
     )
     head_circumference = fields.Float(
+        groups="ssi_partner_health.partner_health_group",
         string="Head Circumference (cm)",
         compute="_compute_head_circumference",
         store=True,
