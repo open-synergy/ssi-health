@@ -1,0 +1,1941 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_health
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__message_needaction
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__message_needaction
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__message_needaction
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__message_needaction
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__message_needaction
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__message_needaction
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__active
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__active
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__active
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__active
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__active
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__active
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__active
+msgid "Active"
+msgstr "Aktif"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__activity_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__activity_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__activity_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__activity_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__activity_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__activity_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__activity_state
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__activity_state
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__activity_state
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__activity_state
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__activity_state
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__activity_state
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_acutestress
+msgid "Acute Stress Disorder"
+msgstr "Gangguan Stres Akut"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_adjustment
+msgid "Adjustment Disorder"
+msgstr "Gangguan Penyesuaian"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_agoraphobia
+msgid "Agoraphobia"
+msgstr "Agorafobia"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_alcoholud
+msgid "Alcohol Use Disorder"
+msgstr "Gangguan Penggunaan Alkohol"
+
+#. module: ssi_health
+#: model:ir.model,name:ssi_health.model_health_allergen
+#: model:res.groups,name:ssi_health.health_allergen_group
+msgid "Allergen"
+msgstr "Alergen"
+
+#. module: ssi_health
+#: model:ir.actions.act_window,name:ssi_health.health_allergen_category_action
+#: model:ir.ui.menu,name:ssi_health.health_allergen_category_menu
+msgid "Allergen Categories"
+msgstr "Kategori Alergen"
+
+#. module: ssi_health
+#: model:ir.model,name:ssi_health.model_health_allergen_category
+#: model:res.groups,name:ssi_health.health_allergen_category_group
+msgid "Allergen Category"
+msgstr "Kategori Alergen"
+
+#. module: ssi_health
+#: model:ir.model,name:ssi_health.model_health_allergen_reaction
+#: model:res.groups,name:ssi_health.health_allergen_reaction_group
+msgid "Allergen Reaction"
+msgstr "Reaksi Alergen"
+
+#. module: ssi_health
+#: model:ir.actions.act_window,name:ssi_health.health_allergen_reaction_action
+#: model:ir.ui.menu,name:ssi_health.health_allergen_reaction_menu
+msgid "Allergen Reactions"
+msgstr "Reaksi Alergen"
+
+#. module: ssi_health
+#: model:ir.actions.act_window,name:ssi_health.health_allergen_action
+#: model:ir.ui.menu,name:ssi_health.health_allergen_menu
+msgid "Allergens"
+msgstr "Alergen"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_j30
+msgid "Allergic Rhinitis"
+msgstr "Rinitis Alergi"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_amoxicillin
+msgid "Amoxicillin"
+msgstr "Amoksisilin"
+
+#. module: ssi_health
+#: model:health.allergen_reaction,name:ssi_health.allergen_reaction_anaphylaxis
+msgid "Anaphylaxis"
+msgstr "Anafilaksis"
+
+#. module: ssi_health
+#: model:health.allergen_reaction,name:ssi_health.allergen_reaction_angioedema
+msgid "Angioedema"
+msgstr "Angioedema"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_anorexia
+msgid "Anorexia Nervosa"
+msgstr "Anoreksia Nervosa"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_antisocialpd
+msgid "Antisocial Personality Disorder"
+msgstr "Gangguan Kepribadian Antisosial"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_anxiety
+msgid "Anxiety Disorders"
+msgstr "Gangguan Kecemasan"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_aspirin
+msgid "Aspirin / NSAIDs"
+msgstr "Aspirin / OAINS"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_j45
+msgid "Asthma"
+msgstr "Asma"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_n06ba09
+msgid "Atomoxetine"
+msgstr "Atomoksetin"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_l20
+msgid "Atopic Dermatitis (Eczema)"
+msgstr "Dermatitis Atopik (Eksim)"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_adhd
+msgid "Attention-Deficit/Hyperactivity Disorder"
+msgstr "Gangguan Pemusatan Perhatian/Hiperaktivitas"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_asd
+msgid "Autism Spectrum Disorder"
+msgstr "Gangguan Spektrum Autisme"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_avoidantpd
+msgid "Avoidant Personality Disorder"
+msgstr "Gangguan Kepribadian Menghindar"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_arfid
+msgid "Avoidant/Restrictive Food Intake Disorder"
+msgstr "Gangguan Asupan Makanan Menghindar/Membatasi"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_beesting
+msgid "Bee Sting"
+msgstr "Sengatan Lebah"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_bingeeating
+msgid "Binge-Eating Disorder"
+msgstr "Gangguan Makan Berlebihan"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_bipolar1
+msgid "Bipolar I Disorder"
+msgstr "Gangguan Bipolar I"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_bipolar2
+msgid "Bipolar II Disorder"
+msgstr "Gangguan Bipolar II"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_bipolar
+msgid "Bipolar and Related Disorders"
+msgstr "Gangguan Bipolar dan Terkait"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.icd10_blood
+msgid "Blood and Immune Disorders (ICD-10 D50-D89)"
+msgstr "Gangguan Darah dan Imun (ICD-10 D50-D89)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_bdd
+msgid "Body Dysmorphic Disorder"
+msgstr "Gangguan Dismorfik Tubuh"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_borderlinepd
+msgid "Borderline Personality Disorder"
+msgstr "Gangguan Kepribadian Ambang"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_briefpsychotic
+msgid "Brief Psychotic Disorder"
+msgstr "Gangguan Psikotik Singkat"
+
+#. module: ssi_health
+#: model:health.allergen_reaction,name:ssi_health.allergen_reaction_bronchospasm
+msgid "Bronchospasm"
+msgstr "Bronkospasme"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_r03ba02
+msgid "Budesonide (inhaler)"
+msgstr "Budesonid (inhaler)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_bulimia
+msgid "Bulimia Nervosa"
+msgstr "Bulimia Nervosa"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_cannabisud
+msgid "Cannabis Use Disorder"
+msgstr "Gangguan Penggunaan Ganja"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_n03af01
+msgid "Carbamazepine"
+msgstr "Karbamazepin"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_catdander
+msgid "Cat Dander"
+msgstr "Bulu dan Serpihan Kulit Kucing"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__category_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__category_id
+#: model_terms:ir.ui.view,arch_db:ssi_health.health_allergen_view_search
+#: model_terms:ir.ui.view,arch_db:ssi_health.health_disease_view_search
+msgid "Category"
+msgstr "Kategori"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_g80
+msgid "Cerebral Palsy"
+msgstr "Palsi Serebral"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_r06ae07
+msgid "Cetirizine"
+msgstr "Setirizin"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_stutter
+msgid "Childhood-Onset Fluency Disorder (Stuttering)"
+msgstr "Gangguan Kelancaran Bicara Onset Masa Kanak-kanak (Gagap)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_b18_1
+msgid "Chronic Hepatitis B"
+msgstr "Hepatitis B Kronis"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.icd10_neuro
+msgid "Chronic Neurological Conditions (ICD-10 G)"
+msgstr "Kondisi Neurologis Kronis (ICD-10 G)"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.icd10_resp
+msgid "Chronic Respiratory Conditions (ICD-10 J)"
+msgstr "Kondisi Pernapasan Kronis (ICD-10 J)"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_cockroach
+msgid "Cockroach Allergen"
+msgstr "Alergen Kecoak"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__code
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__code
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__code
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__code
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__code
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__code
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__code
+msgid "Code"
+msgstr "Kode"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_k90_0
+msgid "Coeliac Disease"
+msgstr "Penyakit Seliak"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_cd
+msgid "Conduct Disorder"
+msgstr "Gangguan Tingkah Laku"
+
+#. module: ssi_health
+#: model:ir.ui.menu,name:ssi_health.menu_health_configuration
+msgid "Configuration"
+msgstr "Konfigurasi"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_q24_9
+msgid "Congenital Heart Disease"
+msgstr "Penyakit Jantung Bawaan"
+
+#. module: ssi_health
+#: model:health.allergen_category,name:ssi_health.allergen_category_contact
+msgid "Contact"
+msgstr "Kontak"
+
+#. module: ssi_health
+#: model:health.allergen_reaction,name:ssi_health.allergen_reaction_contact_dermatitis
+msgid "Contact Dermatitis"
+msgstr "Dermatitis Kontak"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_conversion
+msgid "Conversion Disorder (Functional Neurological Symptom Disorder)"
+msgstr "Gangguan Konversi (Gangguan Gejala Neurologis Fungsional)"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_milk
+msgid "Cow's Milk / Dairy"
+msgstr "Susu Sapi / Produk Susu"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__create_uid
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__create_uid
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__create_uid
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__create_uid
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__create_uid
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__create_uid
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__create_date
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__create_date
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__create_date
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__create_date
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__create_date
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__create_date
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_cyclothymic
+msgid "Cyclothymic Disorder"
+msgstr "Gangguan Siklotimik"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_v03ac03
+msgid "Deferasirox"
+msgstr "Deferasiroks"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_delayedejaculation
+msgid "Delayed Ejaculation"
+msgstr "Ejakulasi Tertunda"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_delirium
+msgid "Delirium"
+msgstr "Delirium"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_delusional
+msgid "Delusional Disorder"
+msgstr "Gangguan Waham"
+
+#. module: ssi_health
+#: model:health.provider_role,name:ssi_health.provider_role_dentist
+msgid "Dentist"
+msgstr "Dokter Gigi"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_dependentpd
+msgid "Dependent Personality Disorder"
+msgstr "Gangguan Kepribadian Dependen"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_depersonalization
+msgid "Depersonalization/Derealization Disorder"
+msgstr "Gangguan Depersonalisasi/Derealisasi"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_depressive
+msgid "Depressive Disorders"
+msgstr "Gangguan Depresif"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_dcd
+msgid "Developmental Coordination Disorder"
+msgstr "Gangguan Koordinasi Perkembangan"
+
+#. module: ssi_health
+#: model:health.allergen_reaction,name:ssi_health.allergen_reaction_diarrhea
+msgid "Diarrhea"
+msgstr "Diare"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_n05ba01
+msgid "Diazepam (rectal)"
+msgstr "Diazepam (rektal)"
+
+#. module: ssi_health
+#: model:ir.model,name:ssi_health.model_health_disease
+#: model:res.groups,name:ssi_health.health_disease_group
+msgid "Disease"
+msgstr "Penyakit"
+
+#. module: ssi_health
+#: model:ir.actions.act_window,name:ssi_health.health_disease_category_action
+#: model:ir.ui.menu,name:ssi_health.health_disease_category_menu
+msgid "Disease Categories"
+msgstr "Kategori Penyakit"
+
+#. module: ssi_health
+#: model:ir.model,name:ssi_health.model_health_disease_category
+#: model:res.groups,name:ssi_health.health_disease_category_group
+msgid "Disease Category"
+msgstr "Kategori Penyakit"
+
+#. module: ssi_health
+#: model:ir.actions.act_window,name:ssi_health.health_disease_action
+#: model:ir.ui.menu,name:ssi_health.health_disease_menu
+msgid "Diseases"
+msgstr "Penyakit"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_dsed
+msgid "Disinhibited Social Engagement Disorder"
+msgstr "Gangguan Keterlibatan Sosial Tanpa Hambatan"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__display_name
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__display_name
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__display_name
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__display_name
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__display_name
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__display_name
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_dmdd
+msgid "Disruptive Mood Dysregulation Disorder"
+msgstr "Gangguan Disregulasi Suasana Hati Disruptif"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_disruptive_conduct
+msgid "Disruptive, Impulse-Control, and Conduct Disorders"
+msgstr "Gangguan Disruptif, Kendali Impuls, dan Tingkah Laku"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_dissociativeamnesia
+msgid "Dissociative Amnesia"
+msgstr "Amnesia Disosiatif"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_dissociative
+msgid "Dissociative Disorders"
+msgstr "Gangguan Disosiatif"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_did
+msgid "Dissociative Identity Disorder"
+msgstr "Gangguan Identitas Disosiatif"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_dogdander
+msgid "Dog Dander"
+msgstr "Bulu dan Serpihan Kulit Anjing"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_q90
+msgid "Down Syndrome"
+msgstr "Sindrom Down"
+
+#. module: ssi_health
+#: model:health.allergen_category,name:ssi_health.allergen_category_drug
+msgid "Drug"
+msgstr "Obat"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_egg
+msgid "Egg"
+msgstr "Telur"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_elimination
+msgid "Elimination Disorders"
+msgstr "Gangguan Eliminasi"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_encopresis
+msgid "Encopresis"
+msgstr "Enkopresis"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.icd10_endo
+msgid "Endocrine and Metabolic Conditions (ICD-10 E)"
+msgstr "Kondisi Endokrin dan Metabolik (ICD-10 E)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_enuresis
+msgid "Enuresis"
+msgstr "Enuresis"
+
+#. module: ssi_health
+#: model:health.allergen_category,name:ssi_health.allergen_category_environmental
+msgid "Environmental"
+msgstr "Lingkungan"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_g40
+msgid "Epilepsy"
+msgstr "Epilepsi"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_c01ca24
+msgid "Epinephrine / Adrenaline (auto-injector)"
+msgstr "Epinefrin / Adrenalin (injektor otomatis)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_erectiledis
+msgid "Erectile Disorder"
+msgstr "Gangguan Ereksi"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_excoriation
+msgid "Excoriation (Skin-Picking) Disorder"
+msgstr "Gangguan Ekskoriasi (Mengorek Kulit)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_exhibitionistic
+msgid "Exhibitionistic Disorder"
+msgstr "Gangguan Ekshibisionistik"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_factitious
+msgid "Factitious Disorder"
+msgstr "Gangguan Buatan (Faktisius)"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_feeding_eating
+msgid "Feeding and Eating Disorders"
+msgstr "Gangguan Pemberian Makan dan Makan"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_femaleorgasmic
+msgid "Female Orgasmic Disorder"
+msgstr "Gangguan Orgasme Wanita"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_fsiad
+msgid "Female Sexual Interest/Arousal Disorder"
+msgstr "Gangguan Minat/Gairah Seksual Wanita"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_b03aa07
+msgid "Ferrous Sulfate (iron)"
+msgstr "Ferro Sulfat (zat besi)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_fetishistic
+msgid "Fetishistic Disorder"
+msgstr "Gangguan Fetisistik"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_fireant
+msgid "Fire Ant Bite"
+msgstr "Gigitan Semut Api"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_fish
+msgid "Fish"
+msgstr "Ikan"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_r03ba05
+msgid "Fluticasone (inhaler)"
+msgstr "Flutikason (inhaler)"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_b03bb01
+msgid "Folic Acid"
+msgstr "Asam Folat"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_health
+#: model:ir.model.fields,help:ssi_health.field_health_allergen__activity_type_icon
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_category__activity_type_icon
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_reaction__activity_type_icon
+#: model:ir.model.fields,help:ssi_health.field_health_disease__activity_type_icon
+#: model:ir.model.fields,help:ssi_health.field_health_disease_category__activity_type_icon
+#: model:ir.model.fields,help:ssi_health.field_health_medication__activity_type_icon
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome mis. fa-tasks"
+
+#. module: ssi_health
+#: model:health.allergen_category,name:ssi_health.allergen_category_food
+msgid "Food"
+msgstr "Makanan"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_formaldehyde
+msgid "Formaldehyde"
+msgstr "Formaldehida"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_fragrance
+msgid "Fragrance / Perfume"
+msgstr "Pewangi / Parfum"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_frotteuristic
+msgid "Frotteuristic Disorder"
+msgstr "Gangguan Froteuristik"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_d55_0
+msgid "G6PD Deficiency"
+msgstr "Defisiensi G6PD"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_gambling
+msgid "Gambling Disorder"
+msgstr "Gangguan Berjudi"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_k21
+msgid "Gastro-Oesophageal Reflux Disease"
+msgstr "Penyakit Refluks Gastroesofageal"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_gender_dysphoria
+msgid "Gender Dysphoria"
+msgstr "Disforia Gender"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_gd_adoladult
+msgid "Gender Dysphoria in Adolescents and Adults"
+msgstr "Disforia Gender pada Remaja dan Dewasa"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_gd_child
+msgid "Gender Dysphoria in Children"
+msgstr "Disforia Gender pada Anak"
+
+#. module: ssi_health
+#: model:health.provider_role,name:ssi_health.provider_role_general_practitioner
+msgid "General Practitioner"
+msgstr "Dokter Umum"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_gad
+msgid "Generalized Anxiety Disorder"
+msgstr "Gangguan Kecemasan Menyeluruh"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_gpppd
+msgid "Genito-Pelvic Pain/Penetration Disorder"
+msgstr "Gangguan Nyeri Genito-Pelvik/Penetrasi"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_h04aa01
+msgid "Glucagon"
+msgstr "Glukagon"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_d66
+msgid "Haemophilia A"
+msgstr "Hemofilia A"
+
+#. module: ssi_health
+#: model:ir.module.category,name:ssi_health.health_module_category
+#: model:ir.ui.menu,name:ssi_health.menu_health
+msgid "Health"
+msgstr "Kesehatan"
+
+#. module: ssi_health
+#: model:ir.module.category,name:ssi_health.health_configurator_module_category
+msgid "Health - Configurator"
+msgstr "Kesehatan - Konfigurator"
+
+#. module: ssi_health
+#: model:ir.module.category,name:ssi_health.health_data_ownership_module_category
+msgid "Health - Data Ownership"
+msgstr "Kesehatan - Kepemilikan Data"
+
+#. module: ssi_health
+#: model:ir.module.category,name:ssi_health.health_workflow_module_category
+msgid "Health - Workflow"
+msgstr "Kesehatan - Alur Kerja"
+
+#. module: ssi_health
+#: model:res.partner.category,name:ssi_health.res_partner_category_health_facility
+msgid "Health Facility"
+msgstr "Fasilitas Kesehatan"
+
+#. module: ssi_health
+#: model:res.partner.category,name:ssi_health.res_partner_category_health_practitioner
+msgid "Health Practitioner"
+msgstr "Tenaga Kesehatan"
+
+#. module: ssi_health
+#: model:ir.model,name:ssi_health.model_health_provider_role
+#: model:res.groups,name:ssi_health.health_provider_role_group
+msgid "Health Provider Role"
+msgstr "Peran Penyedia Layanan Kesehatan"
+
+#. module: ssi_health
+#: model:ir.actions.act_window,name:ssi_health.health_provider_role_action
+msgid "Health Provider Roles"
+msgstr "Peran Penyedia Layanan Kesehatan"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_h90
+msgid "Hearing Loss"
+msgstr "Gangguan Pendengaran"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.icd10_circ
+msgid "Heart and Circulatory Conditions (ICD-10 I/Q2)"
+msgstr "Kondisi Jantung dan Peredaran Darah (ICD-10 I/Q2)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_histrionicpd
+msgid "Histrionic Personality Disorder"
+msgstr "Gangguan Kepribadian Histrionik"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_hoarding
+msgid "Hoarding Disorder"
+msgstr "Gangguan Menimbun"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_dustmite
+msgid "House Dust Mite"
+msgstr "Tungau Debu Rumah"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_hypersomnia
+msgid "Hypersomnolence Disorder"
+msgstr "Gangguan Hipersomnolen"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_e03
+msgid "Hypothyroidism"
+msgstr "Hipotiroidisme"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__id
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__id
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__id
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__id
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__id
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__id
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_m01ae01
+msgid "Ibuprofen"
+msgstr "Ibuprofen"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_health
+#: model:ir.model.fields,help:ssi_health.field_health_allergen__activity_exception_icon
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_category__activity_exception_icon
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_reaction__activity_exception_icon
+#: model:ir.model.fields,help:ssi_health.field_health_disease__activity_exception_icon
+#: model:ir.model.fields,help:ssi_health.field_health_disease_category__activity_exception_icon
+#: model:ir.model.fields,help:ssi_health.field_health_medication__activity_exception_icon
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menunjukkan aktivitas pengecualian."
+
+#. module: ssi_health
+#: model:ir.model.fields,help:ssi_health.field_health_allergen__message_needaction
+#: model:ir.model.fields,help:ssi_health.field_health_allergen__message_unread
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_category__message_needaction
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_category__message_unread
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_reaction__message_needaction
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_reaction__message_unread
+#: model:ir.model.fields,help:ssi_health.field_health_disease__message_needaction
+#: model:ir.model.fields,help:ssi_health.field_health_disease__message_unread
+#: model:ir.model.fields,help:ssi_health.field_health_disease_category__message_needaction
+#: model:ir.model.fields,help:ssi_health.field_health_disease_category__message_unread
+#: model:ir.model.fields,help:ssi_health.field_health_medication__message_needaction
+#: model:ir.model.fields,help:ssi_health.field_health_medication__message_unread
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__message_needaction
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_health
+#: model:ir.model.fields,help:ssi_health.field_health_allergen__message_has_error
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_category__message_has_error
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_reaction__message_has_error
+#: model:ir.model.fields,help:ssi_health.field_health_disease__message_has_error
+#: model:ir.model.fields,help:ssi_health.field_health_disease_category__message_has_error
+#: model:ir.model.fields,help:ssi_health.field_health_medication__message_has_error
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan memiliki kesalahan pengiriman."
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_illnessanxiety
+msgid "Illness Anxiety Disorder"
+msgstr "Gangguan Kecemasan Akan Penyakit"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_d69_3
+msgid "Immune Thrombocytopenic Purpura"
+msgstr "Purpura Trombositopenik Imun"
+
+#. module: ssi_health
+#: model:ir.model.fields.selection,name:ssi_health.selection__health_provider_role__provider_type__individual
+msgid "Individual"
+msgstr "Perorangan"
+
+#. module: ssi_health
+#: model:health.allergen_category,name:ssi_health.allergen_category_insect
+msgid "Insect"
+msgstr "Serangga"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_insomnia
+msgid "Insomnia Disorder"
+msgstr "Gangguan Insomnia"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_a10a
+msgid "Insulin"
+msgstr "Insulin"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_intellectdis
+msgid "Intellectual Disability (Intellectual Developmental Disorder)"
+msgstr "Disabilitas Intelektual (Gangguan Perkembangan Intelektual)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_ied
+msgid "Intermittent Explosive Disorder"
+msgstr "Gangguan Eksplosif Intermiten"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_contrastmedia
+msgid "Iodinated Contrast Media"
+msgstr "Media Kontras Beriodium"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_d50
+msgid "Iron Deficiency Anaemia"
+msgstr "Anemia Defisiensi Besi"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__message_is_follower
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__message_is_follower
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__message_is_follower
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__message_is_follower
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__message_is_follower
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__message_is_follower
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_j04ac01
+msgid "Isoniazid"
+msgstr "Isoniazid"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_m08
+msgid "Juvenile Idiopathic Arthritis"
+msgstr "Artritis Idiopatik Juvenil"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_kleptomania
+msgid "Kleptomania"
+msgstr "Kleptomania"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_langdis
+msgid "Language Disorder"
+msgstr "Gangguan Bahasa"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen____last_update
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category____last_update
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction____last_update
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease____last_update
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category____last_update
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication____last_update
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__write_uid
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__write_uid
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__write_uid
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__write_uid
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__write_uid
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__write_uid
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__write_date
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__write_date
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__write_date
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__write_date
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__write_date
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__write_date
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_health
+#: model:health.allergen_category,name:ssi_health.allergen_category_latex
+msgid "Latex"
+msgstr "Lateks"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_n03ax14
+msgid "Levetiracetam"
+msgstr "Levetirasetam"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_h03aa01
+msgid "Levothyroxine"
+msgstr "Levotiroksin"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_localanesthetic
+msgid "Local Anesthetics"
+msgstr "Anestesi Lokal"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_r06ax13
+msgid "Loratadine"
+msgstr "Loratadin"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_mdd
+msgid "Major Depressive Disorder"
+msgstr "Gangguan Depresi Mayor"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_majorncd
+msgid "Major Neurocognitive Disorder"
+msgstr "Gangguan Neurokognitif Mayor"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_alzheimerncd
+msgid "Major/Mild Neurocognitive Disorder Due to Alzheimer's Disease"
+msgstr "Gangguan Neurokognitif Mayor/Ringan akibat Penyakit Alzheimer"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_mhsdd
+msgid "Male Hypoactive Sexual Desire Disorder"
+msgstr "Gangguan Hasrat Seksual Hipoaktif Pria"
+
+#. module: ssi_health
+#: model:ir.model.fields,help:ssi_health.field_health_allergen__active
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_category__active
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_reaction__active
+#: model:ir.model.fields,help:ssi_health.field_health_disease__active
+#: model:ir.model.fields,help:ssi_health.field_health_disease_category__active
+#: model:ir.model.fields,help:ssi_health.field_health_medication__active
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+"Status data master\n"
+"\n"
+"* Data tidak aktif tidak dapat dipilih saat membuat transaksi baru\n"
+"* Transaksi dengan data master tidak aktif masih dapat dilihat\n"
+"* Setel data master menjadi tidak aktif jika data master tidak lagi diperlukan,\n"
+"tetapi data master sudah digunakan pada transaksi"
+
+#. module: ssi_health
+#: model:ir.model.fields,help:ssi_health.field_health_allergen__code
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_category__code
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_reaction__code
+#: model:ir.model.fields,help:ssi_health.field_health_disease__code
+#: model:ir.model.fields,help:ssi_health.field_health_disease_category__code
+#: model:ir.model.fields,help:ssi_health.field_health_medication__code
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+"Pengidentifikasi unik data master.\n"
+"\n"
+"* Isi dengan '/' jika Anda tidak memerlukan pengidentifikasi unik\n"
+"* Klik tombol 'Buat Kode' untuk menetapkan kode secara otomatis.\n"
+"  Templat penomoran harus disetel untuk melakukan tindakan ini\n"
+"  Hanya data master dengan kode '/' yang akan diberi kode otomatis"
+
+#. module: ssi_health
+#: model:ir.model,name:ssi_health.model_health_medication
+#: model:res.groups,name:ssi_health.health_medication_group
+msgid "Medication"
+msgstr "Obat"
+
+#. module: ssi_health
+#: model:ir.actions.act_window,name:ssi_health.health_medication_action
+#: model:ir.ui.menu,name:ssi_health.health_medication_menu
+msgid "Medications"
+msgstr "Obat-obatan"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__message_has_error
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__message_has_error
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__message_has_error
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__message_has_error
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__message_has_error
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__message_has_error
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__message_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__message_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__message_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__message_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__message_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__message_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_a10ba02
+msgid "Metformin"
+msgstr "Metformin"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_n06ba04
+msgid "Methylphenidate"
+msgstr "Metilfenidat"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_n05cd08
+msgid "Midazolam (buccal/nasal)"
+msgstr "Midazolam (bukal/nasal)"
+
+#. module: ssi_health
+#: model:health.provider_role,name:ssi_health.provider_role_midwife
+msgid "Midwife"
+msgstr "Bidan"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_g43
+msgid "Migraine"
+msgstr "Migrain"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_mildncd
+msgid "Mild Neurocognitive Disorder"
+msgstr "Gangguan Neurokognitif Ringan"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_mold
+msgid "Mold / Fungus Spores"
+msgstr "Spora Kapang / Jamur"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_r03dc03
+msgid "Montelukast"
+msgstr "Montelukast"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_mosquito
+msgid "Mosquito Bite"
+msgstr "Gigitan Nyamuk"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_h52_1
+msgid "Myopia"
+msgstr "Miopia"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__name
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__name
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__name
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__name
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__name
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__name
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_narcissisticpd
+msgid "Narcissistic Personality Disorder"
+msgstr "Gangguan Kepribadian Narsistik"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_narcolepsy
+msgid "Narcolepsy"
+msgstr "Narkolepsi"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_naturallatex
+msgid "Natural Rubber Latex"
+msgstr "Lateks Karet Alam"
+
+#. module: ssi_health
+#: model:health.allergen_reaction,name:ssi_health.allergen_reaction_nausea_vomiting
+msgid "Nausea and Vomiting"
+msgstr "Mual dan Muntah"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_n04
+msgid "Nephrotic Syndrome"
+msgstr "Sindrom Nefrotik"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_neurocognitive
+msgid "Neurocognitive Disorders"
+msgstr "Gangguan Neurokognitif"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_neurodevelopmental
+msgid "Neurodevelopmental Disorders"
+msgstr "Gangguan Perkembangan Saraf"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__activity_summary
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__activity_summary
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__activity_summary
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__activity_summary
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__activity_summary
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__activity_summary
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__activity_type_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__activity_type_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__activity_type_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__activity_type_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__activity_type_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__activity_type_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_nickel
+msgid "Nickel"
+msgstr "Nikel"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_nightmaredis
+msgid "Nightmare Disorder"
+msgstr "Gangguan Mimpi Buruk"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_sleepwalking
+msgid "Non-Rapid Eye Movement Sleep Arousal Disorder (Sleepwalking Type)"
+msgstr "Gangguan Terjaga dari Tidur Non-REM (Tipe Berjalan Sambil Tidur)"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__note
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__note
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__note
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__note
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__note
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__note
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah Kesalahan"
+
+#. module: ssi_health
+#: model:ir.model.fields,help:ssi_health.field_health_allergen__message_needaction_counter
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_category__message_needaction_counter
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_reaction__message_needaction_counter
+#: model:ir.model.fields,help:ssi_health.field_health_disease__message_needaction_counter
+#: model:ir.model.fields,help:ssi_health.field_health_disease_category__message_needaction_counter
+#: model:ir.model.fields,help:ssi_health.field_health_medication__message_needaction_counter
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_health
+#: model:ir.model.fields,help:ssi_health.field_health_allergen__message_has_error_counter
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_category__message_has_error_counter
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_reaction__message_has_error_counter
+#: model:ir.model.fields,help:ssi_health.field_health_disease__message_has_error_counter
+#: model:ir.model.fields,help:ssi_health.field_health_disease_category__message_has_error_counter
+#: model:ir.model.fields,help:ssi_health.field_health_medication__message_has_error_counter
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_health
+#: model:ir.model.fields,help:ssi_health.field_health_allergen__message_unread_counter
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_category__message_unread_counter
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_reaction__message_unread_counter
+#: model:ir.model.fields,help:ssi_health.field_health_disease__message_unread_counter
+#: model:ir.model.fields,help:ssi_health.field_health_disease_category__message_unread_counter
+#: model:ir.model.fields,help:ssi_health.field_health_medication__message_unread_counter
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_e66
+msgid "Obesity"
+msgstr "Obesitas"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_ocd
+msgid "Obsessive-Compulsive Disorder"
+msgstr "Gangguan Obsesif-Kompulsif"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_ocpd
+msgid "Obsessive-Compulsive Personality Disorder"
+msgstr "Gangguan Kepribadian Obsesif-Kompulsif"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_obsessive_compulsive
+msgid "Obsessive-Compulsive and Related Disorders"
+msgstr "Gangguan Obsesif-Kompulsif dan Terkait"
+
+#. module: ssi_health
+#: model:health.provider_role,name:ssi_health.provider_role_obstetrician
+msgid "Obstetrician"
+msgstr "Dokter Spesialis Kandungan"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_sleepapnea
+msgid "Obstructive Sleep Apnea Hypopnea"
+msgstr "Apnea-Hipopnea Tidur Obstruktif"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_a02bc01
+msgid "Omeprazole"
+msgstr "Omeprazol"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_opioidud
+msgid "Opioid Use Disorder"
+msgstr "Gangguan Penggunaan Opioid"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_odd
+msgid "Oppositional Defiant Disorder"
+msgstr "Gangguan Penentangan Oposisional"
+
+#. module: ssi_health
+#: model:ir.model.fields.selection,name:ssi_health.selection__health_provider_role__provider_type__organization
+msgid "Organization"
+msgstr "Organisasi"
+
+#. module: ssi_health
+#: model:health.allergen_category,name:ssi_health.allergen_category_other
+msgid "Other"
+msgstr "Lainnya"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.icd10_other
+msgid "Other Chronic Physical Conditions (ICD-10)"
+msgstr "Kondisi Fisik Kronis Lainnya (ICD-10)"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_other_mental
+msgid "Other Mental Disorders"
+msgstr "Gangguan Mental Lainnya"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_otherpetdander
+msgid "Other Pet Dander (General)"
+msgstr "Bulu Hewan Peliharaan Lain (Umum)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_omd_medical
+msgid "Other Specified Mental Disorder Due to Another Medical Condition"
+msgstr "Gangguan Mental Tertentu Lainnya akibat Kondisi Medis Lain"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_panic
+msgid "Panic Disorder"
+msgstr "Gangguan Panik"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_n02be01
+msgid "Paracetamol"
+msgstr "Parasetamol"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_paranoidpd
+msgid "Paranoid Personality Disorder"
+msgstr "Gangguan Kepribadian Paranoid"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_paraphilic
+msgid "Paraphilic Disorders"
+msgstr "Gangguan Parafilik"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__parent_id
+#: model_terms:ir.ui.view,arch_db:ssi_health.health_disease_category_view_search
+msgid "Parent Category"
+msgstr "Kategori Induk"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_peanut
+msgid "Peanut"
+msgstr "Kacang Tanah"
+
+#. module: ssi_health
+#: model:health.provider_role,name:ssi_health.provider_role_pediatrician
+msgid "Pediatrician"
+msgstr "Dokter Spesialis Anak"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_pedophilic
+msgid "Pedophilic Disorder"
+msgstr "Gangguan Pedofilik"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_penicillin
+msgid "Penicillin"
+msgstr "Penisilin"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_ticmotorvocal
+msgid "Persistent (Chronic) Motor or Vocal Tic Disorder"
+msgstr "Gangguan Tik Motorik atau Vokal Persisten (Kronis)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_dysthymia
+msgid "Persistent Depressive Disorder (Dysthymia)"
+msgstr "Gangguan Depresi Persisten (Distimia)"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_personality
+msgid "Personality Disorders"
+msgstr "Gangguan Kepribadian"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_n03ab02
+msgid "Phenytoin"
+msgstr "Fenitoin"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_pica
+msgid "Pica"
+msgstr "Pika"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_poisonivy
+msgid "Poison Ivy/Oak (Urushiol)"
+msgstr "Tanaman Poison Ivy/Oak (Urushiol)"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_pollen
+msgid "Pollen"
+msgstr "Serbuk Sari"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_ptsd
+msgid "Post-Traumatic Stress Disorder"
+msgstr "Gangguan Stres Pascatrauma"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_h02ab07
+msgid "Prednisone"
+msgstr "Prednison"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_prematureejac
+msgid "Premature (Early) Ejaculation"
+msgstr "Ejakulasi Dini"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_pmdd
+msgid "Premenstrual Dysphoric Disorder"
+msgstr "Gangguan Disforik Pramenstruasi"
+
+#. module: ssi_health
+#: model:health.provider_role,name:ssi_health.provider_role_primary_health_facility
+msgid "Primary Health Facility"
+msgstr "Fasilitas Kesehatan Tingkat Pertama"
+
+#. module: ssi_health
+#: model:ir.ui.menu,name:ssi_health.health_provider_role_menu
+msgid "Provider Roles"
+msgstr "Peran Penyedia Layanan"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__provider_type
+msgid "Provider Type"
+msgstr "Jenis Penyedia Layanan"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_ticprovisional
+msgid "Provisional Tic Disorder"
+msgstr "Gangguan Tik Sementara"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_pyromania
+msgid "Pyromania"
+msgstr "Piromania"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_rad
+msgid "Reactive Attachment Disorder"
+msgstr "Gangguan Kelekatan Reaktif"
+
+#. module: ssi_health
+#: model:health.provider_role,name:ssi_health.provider_role_referral_hospital
+msgid "Referral Hospital"
+msgstr "Rumah Sakit Rujukan"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__activity_user_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__activity_user_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__activity_user_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__activity_user_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__activity_user_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__activity_user_id
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_i09_9
+msgid "Rheumatic Heart Disease"
+msgstr "Penyakit Jantung Rematik"
+
+#. module: ssi_health
+#: model:health.allergen_reaction,name:ssi_health.allergen_reaction_rhinitis
+msgid "Rhinitis"
+msgstr "Rinitis"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_j04ab02
+msgid "Rifampicin"
+msgstr "Rifampisin"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_n05ax08
+msgid "Risperidone"
+msgstr "Risperidon"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_rumination
+msgid "Rumination Disorder"
+msgstr "Gangguan Ruminasi"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_r03ac02
+msgid "Salbutamol (inhaler)"
+msgstr "Salbutamol (inhaler)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_schizoaff
+msgid "Schizoaffective Disorder"
+msgstr "Gangguan Skizoafektif"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_schizoidpd
+msgid "Schizoid Personality Disorder"
+msgstr "Gangguan Kepribadian Skizoid"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_schizo
+msgid "Schizophrenia"
+msgstr "Skizofrenia"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_schizophrenia_spectrum
+msgid "Schizophrenia Spectrum and Other Psychotic Disorders"
+msgstr "Spektrum Skizofrenia dan Gangguan Psikotik Lainnya"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_schizophreniform
+msgid "Schizophreniform Disorder"
+msgstr "Gangguan Skizofreniform"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_schizotypalpd
+msgid "Schizotypal Personality Disorder"
+msgstr "Gangguan Kepribadian Skizotipal"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_m41
+msgid "Scoliosis"
+msgstr "Skoliosis"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_selectivemute
+msgid "Selective Mutism"
+msgstr "Mutisme Selektif"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_separationanx
+msgid "Separation Anxiety Disorder"
+msgstr "Gangguan Kecemasan Perpisahan"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_sesame
+msgid "Sesame"
+msgstr "Wijen"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_sexual_dysfunctions
+msgid "Sexual Dysfunctions"
+msgstr "Disfungsi Seksual"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_sexualmasochism
+msgid "Sexual Masochism Disorder"
+msgstr "Gangguan Masokisme Seksual"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_sexualsadism
+msgid "Sexual Sadism Disorder"
+msgstr "Gangguan Sadisme Seksual"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_shellfish
+msgid "Shellfish / Crustacean"
+msgstr "Kerang / Krustasea"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_sleep_wake
+msgid "Sleep-Wake Disorders"
+msgstr "Gangguan Tidur-Bangun"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_spcd
+msgid "Social (Pragmatic) Communication Disorder"
+msgstr "Gangguan Komunikasi Sosial (Pragmatis)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_socialanx
+msgid "Social Anxiety Disorder (Social Phobia)"
+msgstr "Gangguan Kecemasan Sosial (Fobia Sosial)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_somatic
+msgid "Somatic Symptom Disorder"
+msgstr "Gangguan Gejala Somatik"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_somatic_symptom
+msgid "Somatic Symptom and Related Disorders"
+msgstr "Gangguan Gejala Somatik dan Terkait"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_soy
+msgid "Soy"
+msgstr "Kedelai"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_sld
+msgid "Specific Learning Disorder"
+msgstr "Gangguan Belajar Spesifik"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_specificphobia
+msgid "Specific Phobia"
+msgstr "Fobia Spesifik"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_speechsound
+msgid "Speech Sound Disorder"
+msgstr "Gangguan Bunyi Bicara"
+
+#. module: ssi_health
+#: model:ir.model.fields,help:ssi_health.field_health_allergen__activity_state
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_category__activity_state
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_reaction__activity_state
+#: model:ir.model.fields,help:ssi_health.field_health_disease__activity_state
+#: model:ir.model.fields,help:ssi_health.field_health_disease_category__activity_state
+#: model:ir.model.fields,help:ssi_health.field_health_medication__activity_state
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo telah berlalu\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas di masa depan."
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_stereotypic
+msgid "Stereotypic Movement Disorder"
+msgstr "Gangguan Gerakan Stereotipik"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_stimulantud
+msgid "Stimulant Use Disorder"
+msgstr "Gangguan Penggunaan Stimulan"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_substance_related
+msgid "Substance-Related and Addictive Disorders"
+msgstr "Gangguan Terkait Zat dan Adiktif"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_sulfa
+msgid "Sulfa Drugs (Sulfonamides)"
+msgstr "Obat Sulfa (Sulfonamida)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_d56
+msgid "Thalassaemia"
+msgstr "Talasemia"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_tobaccoud
+msgid "Tobacco Use Disorder"
+msgstr "Gangguan Penggunaan Tembakau"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_tourette
+msgid "Tourette's Disorder"
+msgstr "Gangguan Tourette"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_transvestic
+msgid "Transvestic Disorder"
+msgstr "Gangguan Transvestik"
+
+#. module: ssi_health
+#: model:health.disease_category,name:ssi_health.dsm5_trauma_stressor
+msgid "Trauma- and Stressor-Related Disorders"
+msgstr "Gangguan Terkait Trauma dan Stresor"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_treenut
+msgid "Tree Nuts"
+msgstr "Kacang Pohon"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_trichotillomania
+msgid "Trichotillomania (Hair-Pulling Disorder)"
+msgstr "Trikotilomania (Gangguan Mencabut Rambut)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_a15
+msgid "Tuberculosis (under treatment)"
+msgstr "Tuberkulosis (dalam pengobatan)"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_e10
+msgid "Type 1 Diabetes Mellitus"
+msgstr "Diabetes Melitus Tipe 1"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_e11
+msgid "Type 2 Diabetes Mellitus"
+msgstr "Diabetes Melitus Tipe 2"
+
+#. module: ssi_health
+#: model:ir.model.fields,help:ssi_health.field_health_allergen__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_category__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_reaction__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_health.field_health_disease__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_health.field_health_disease_category__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_health.field_health_medication__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada catatan."
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__message_unread
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__message_unread
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__message_unread
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__message_unread
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__message_unread
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__message_unread
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan yang Belum Dibaca"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_unspecifiedmd
+msgid "Unspecified Mental Disorder"
+msgstr "Gangguan Mental Tidak Spesifik"
+
+#. module: ssi_health
+#: model:health.allergen_reaction,name:ssi_health.allergen_reaction_urticaria
+msgid "Urticaria"
+msgstr "Urtikaria"
+
+#. module: ssi_health
+#: model:health.medication,name:ssi_health.health_medication_n03ag01
+msgid "Valproic Acid"
+msgstr "Asam Valproat"
+
+#. module: ssi_health
+#: model:health.disease,name:ssi_health.health_disease_voyeuristic
+msgid "Voyeuristic Disorder"
+msgstr "Gangguan Voyeuristik"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_waspsting
+msgid "Wasp Sting"
+msgstr "Sengatan Tawon"
+
+#. module: ssi_health
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen__website_message_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_category__website_message_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_allergen_reaction__website_message_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease__website_message_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_disease_category__website_message_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_medication__website_message_ids
+#: model:ir.model.fields,field_description:ssi_health.field_health_provider_role__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_health
+#: model:ir.model.fields,help:ssi_health.field_health_allergen__website_message_ids
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_category__website_message_ids
+#: model:ir.model.fields,help:ssi_health.field_health_allergen_reaction__website_message_ids
+#: model:ir.model.fields,help:ssi_health.field_health_disease__website_message_ids
+#: model:ir.model.fields,help:ssi_health.field_health_disease_category__website_message_ids
+#: model:ir.model.fields,help:ssi_health.field_health_medication__website_message_ids
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_health
+#: model:health.allergen,name:ssi_health.health_allergen_wheat
+msgid "Wheat / Gluten"
+msgstr "Gandum / Gluten"
+
+#. module: ssi_health
+#: model:ir.model.fields,help:ssi_health.field_health_provider_role__provider_type
+msgid ""
+"Whether this role applies to an individual person (e.g. a physician) or to "
+"an organization (e.g. a health facility)."
+msgstr "Menentukan apakah peran ini berlaku untuk perorangan (mis. dokter) atau organisasi (mis. fasilitas kesehatan)."
