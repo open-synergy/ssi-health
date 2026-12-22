@@ -1,0 +1,721 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_partner_health
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: ssi_partner_health
+#: model:ir.model,name:ssi_partner_health.model_partner_body_measurement_mixin
+msgid "Abstract Class for Partner Body Measurement"
+msgstr "Kelas Abstrak untuk Pengukuran Tubuh Mitra"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_allergy__note
+msgid "Additional information about this allergy."
+msgstr "Informasi tambahan tentang alergi ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_disease_history__note
+msgid "Additional information about this disease history."
+msgstr "Informasi tambahan tentang riwayat penyakit ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_health_provider__note
+msgid "Additional information about this provider link."
+msgstr "Informasi tambahan tentang tautan penyedia layanan ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_medication__instruction
+msgid "Additional instruction for taking this medication."
+msgstr "Petunjuk tambahan untuk mengonsumsi obat ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_allergy__allergen_id
+msgid "Allergen"
+msgstr "Alergen"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_allergy__allergen_id
+msgid "Allergen the contact is allergic to."
+msgstr "Alergen yang memicu alergi pada kontak ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__allergy_ids
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_users__allergy_ids
+#: model_terms:ir.ui.view,arch_db:ssi_partner_health.res_partner_view_form
+msgid "Allergies"
+msgstr "Alergi"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_res_partner__allergy_ids
+#: model:ir.model.fields,help:ssi_partner_health.field_res_users__allergy_ids
+msgid "Allergies recorded for this contact."
+msgstr "Alergi yang tercatat untuk kontak ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_medication__frequency__prn
+msgid "As needed (PRN)"
+msgstr "Bila perlu (PRN)"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_medication__is_ongoing
+msgid "Automatically filled: checked while End Date is empty."
+msgstr "Terisi otomatis: dicentang selama Tanggal Selesai kosong."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_res_partner__family_doctor_id
+#: model:ir.model.fields,help:ssi_partner_health.field_res_users__family_doctor_id
+msgid ""
+"Automatically filled: the individual provider with the lowest Sequence in "
+"Health Providers."
+msgstr "Terisi otomatis: penyedia perorangan dengan Urutan terkecil di Penyedia Layanan Kesehatan."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_res_partner__health_facility_id
+#: model:ir.model.fields,help:ssi_partner_health.field_res_users__health_facility_id
+msgid ""
+"Automatically filled: the organization provider with the lowest Sequence in "
+"Health Providers."
+msgstr "Terisi otomatis: penyedia organisasi dengan Urutan terkecil di Penyedia Layanan Kesehatan."
+
+#. module: ssi_partner_health
+#: model_terms:ir.ui.view,arch_db:ssi_partner_health.res_partner_view_form
+msgid "Body Measurements"
+msgstr "Pengukuran Tubuh"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_allergy__reaction_ids
+msgid ""
+"Clinical manifestations observed for this allergy. Zero or more may be "
+"recorded."
+msgstr "Manifestasi klinis yang teramati pada alergi ini. Dapat dicatat nol atau lebih."
+
+#. module: ssi_partner_health
+#: model:ir.model,name:ssi_partner_health.model_res_partner
+msgid "Contact"
+msgstr "Kontak"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_allergy__partner_id
+msgid "Contact this allergy belongs to."
+msgstr "Kontak pemilik alergi ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_disease_history__partner_id
+msgid "Contact this disease history belongs to."
+msgstr "Kontak pemilik riwayat penyakit ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_head_circumference__partner_id
+msgid "Contact this head circumference measurement belongs to."
+msgstr "Kontak pemilik pengukuran lingkar kepala ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_health_provider__partner_id
+msgid "Contact this health provider is linked to."
+msgstr "Kontak yang ditautkan dengan penyedia layanan kesehatan ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_height__partner_id
+msgid "Contact this height measurement belongs to."
+msgstr "Kontak pemilik pengukuran tinggi badan ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_medication__partner_id
+msgid "Contact this medication belongs to."
+msgstr "Kontak pemilik data obat ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_weight__partner_id
+msgid "Contact this weight measurement belongs to."
+msgstr "Kontak pemilik pengukuran berat badan ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_allergy__create_uid
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_disease_history__create_uid
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_head_circumference__create_uid
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_health_provider__create_uid
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_height__create_uid
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__create_uid
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_weight__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_allergy__create_date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_disease_history__create_date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_head_circumference__create_date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_health_provider__create_date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_height__create_date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__create_date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_weight__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_body_measurement_mixin__date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_head_circumference__date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_height__date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_weight__date
+msgid "Date"
+msgstr "Tanggal"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_disease_history__date_diagnosed
+msgid "Date Diagnosed"
+msgstr "Tanggal Diagnosis"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_disease_history__date_recovered
+msgid "Date Recovered"
+msgstr "Tanggal Sembuh"
+
+#. module: ssi_partner_health
+#: code:addons/ssi_partner_health/models/partner_disease_history.py:0
+#, python-format
+msgid "Date recovered cannot be earlier than date diagnosed"
+msgstr "Tanggal sembuh tidak boleh lebih awal dari tanggal diagnosis"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_disease_history__date_recovered
+msgid "Date the contact recovered from this disease."
+msgstr "Tanggal kontak sembuh dari penyakit ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_medication__date_start
+msgid "Date the contact started taking this medication."
+msgstr "Tanggal kontak mulai mengonsumsi obat ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_medication__date_end
+msgid ""
+"Date the contact stopped taking this medication. Leave empty while the "
+"medication is still ongoing."
+msgstr "Tanggal kontak berhenti mengonsumsi obat ini. Kosongkan selama obat masih dikonsumsi."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_disease_history__date_diagnosed
+msgid "Date the contact was diagnosed with this disease."
+msgstr "Tanggal kontak didiagnosis menderita penyakit ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_body_measurement_mixin__date
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_head_circumference__date
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_height__date
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_weight__date
+msgid "Date the measurement was taken."
+msgstr "Tanggal pengukuran dilakukan."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_health_provider__date_start
+msgid "Date this contact started being served by this provider."
+msgstr "Tanggal kontak ini mulai dilayani oleh penyedia tersebut."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_health_provider__role_id
+msgid ""
+"Descriptive role of this provider, e.g. General Practitioner. Optional, does"
+" not affect ranking."
+msgstr "Peran penyedia layanan ini sebagai keterangan, mis. Dokter Umum. Opsional, tidak memengaruhi peringkat."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_health_provider__sequence
+msgid ""
+"Determines ranking among the contact's providers. The top individual "
+"provider becomes the Family Doctor; the top organization provider becomes "
+"the Health Facility."
+msgstr "Menentukan peringkat di antara penyedia layanan milik kontak. Penyedia perorangan teratas menjadi Dokter Keluarga; penyedia organisasi teratas menjadi Fasilitas Kesehatan."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_disease_history__disease_id
+msgid "Disease"
+msgstr "Penyakit"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__disease_history_id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__disease_history_ids
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_users__disease_history_ids
+#: model_terms:ir.ui.view,arch_db:ssi_partner_health.res_partner_view_form
+msgid "Disease History"
+msgstr "Riwayat Penyakit"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_medication__disease_history_id
+msgid ""
+"Disease history entry this medication was prescribed for, if any. Optional."
+msgstr "Entri riwayat penyakit yang menjadi dasar peresepan obat ini, bila ada. Opsional."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_res_partner__disease_history_ids
+#: model:ir.model.fields,help:ssi_partner_health.field_res_users__disease_history_ids
+msgid "Disease history recorded for this contact."
+msgstr "Riwayat penyakit yang tercatat untuk kontak ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_disease_history__disease_id
+msgid "Disease the contact has been diagnosed with."
+msgstr "Penyakit yang didiagnosis pada kontak ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_allergy__display_name
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_body_measurement_mixin__display_name
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_disease_history__display_name
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_head_circumference__display_name
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_health_provider__display_name
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_height__display_name
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__display_name
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_weight__display_name
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__dose
+msgid "Dose"
+msgstr "Dosis"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__date_end
+msgid "End Date"
+msgstr "Tanggal Selesai"
+
+#. module: ssi_partner_health
+#: code:addons/ssi_partner_health/models/partner_medication.py:0
+#, python-format
+msgid "End date cannot be earlier than start date"
+msgstr "Tanggal selesai tidak boleh lebih awal dari tanggal mulai"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__family_doctor_id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_users__family_doctor_id
+msgid "Family Doctor"
+msgstr "Dokter Keluarga"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_medication__frequency__qds
+msgid "Four times a day"
+msgstr "Empat kali sehari"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_medication__dose
+msgid "Free-text dose, e.g. '500mg'."
+msgstr "Dosis dalam teks bebas, mis. '500mg'."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__frequency
+msgid "Frequency"
+msgstr "Frekuensi"
+
+#. module: ssi_partner_health
+#: model_terms:ir.ui.view,arch_db:ssi_partner_health.res_partner_view_form
+msgid "Head Circumference"
+msgstr "Lingkar Kepala"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_head_circumference__value
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__head_circumference
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_users__head_circumference
+msgid "Head Circumference (cm)"
+msgstr "Lingkar Kepala (cm)"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__head_circumference_ids
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_users__head_circumference_ids
+msgid "Head Circumferences"
+msgstr "Riwayat Lingkar Kepala"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_res_partner__head_circumference_ids
+#: model:ir.model.fields,help:ssi_partner_health.field_res_users__head_circumference_ids
+msgid "Head circumference measurement history of this contact."
+msgstr "Riwayat pengukuran lingkar kepala kontak ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_head_circumference__value
+msgid ""
+"Head circumference measurement in centimeters. Must be greater than zero."
+msgstr "Hasil pengukuran lingkar kepala dalam sentimeter. Harus lebih besar dari nol."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__health_facility_id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_users__health_facility_id
+msgid "Health Facility"
+msgstr "Fasilitas Kesehatan"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__health_provider_ids
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_users__health_provider_ids
+#: model_terms:ir.ui.view,arch_db:ssi_partner_health.res_partner_view_form
+msgid "Health Providers"
+msgstr "Penyedia Layanan Kesehatan"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_res_partner__health_provider_ids
+#: model:ir.model.fields,help:ssi_partner_health.field_res_users__health_provider_ids
+msgid "Health care providers recorded for this contact."
+msgstr "Penyedia layanan kesehatan yang tercatat untuk kontak ini."
+
+#. module: ssi_partner_health
+#: model_terms:ir.ui.view,arch_db:ssi_partner_health.res_partner_view_form
+msgid "Height"
+msgstr "Tinggi Badan"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_height__value
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__height
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_users__height
+msgid "Height (cm)"
+msgstr "Tinggi Badan (cm)"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_res_partner__height_ids
+#: model:ir.model.fields,help:ssi_partner_health.field_res_users__height_ids
+msgid "Height measurement history of this contact."
+msgstr "Riwayat pengukuran tinggi badan kontak ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_height__value
+msgid "Height measurement in centimeters. Must be greater than zero."
+msgstr "Hasil pengukuran tinggi badan dalam sentimeter. Harus lebih besar dari nol."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__height_ids
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_users__height_ids
+msgid "Heights"
+msgstr "Riwayat Tinggi Badan"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_medication__frequency
+msgid "How often the medication is taken."
+msgstr "Seberapa sering obat dikonsumsi."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_medication__route
+msgid "How the medication is administered."
+msgstr "Cara pemberian obat."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_allergy__id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_body_measurement_mixin__id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_disease_history__id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_head_circumference__id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_health_provider__id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_height__id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_weight__id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_medication__route__inhalation
+msgid "Inhalation"
+msgstr "Inhalasi"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_medication__route__injection
+msgid "Injection"
+msgstr "Suntikan"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__instruction
+msgid "Instruction"
+msgstr "Petunjuk"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_allergy____last_update
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_body_measurement_mixin____last_update
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_disease_history____last_update
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_head_circumference____last_update
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_health_provider____last_update
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_height____last_update
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication____last_update
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_weight____last_update
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_allergy__write_uid
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_disease_history__write_uid
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_head_circumference__write_uid
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_health_provider__write_uid
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_height__write_uid
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__write_uid
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_weight__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_allergy__write_date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_disease_history__write_date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_head_circumference__write_date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_health_provider__write_date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_height__write_date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__write_date
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_weight__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_res_partner__head_circumference
+#: model:ir.model.fields,help:ssi_partner_health.field_res_users__head_circumference
+msgid ""
+"Latest recorded head circumference (cm), taken from the most recent entry in"
+" the head circumference history. 0.0 if no measurement is recorded."
+msgstr "Lingkar kepala terakhir yang tercatat (cm), diambil dari entri terbaru pada riwayat lingkar kepala. 0.0 bila belum ada pengukuran yang tercatat."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_res_partner__height
+#: model:ir.model.fields,help:ssi_partner_health.field_res_users__height
+msgid ""
+"Latest recorded height (cm), taken from the most recent entry in the height "
+"history. 0.0 if no measurement is recorded."
+msgstr "Tinggi badan terakhir yang tercatat (cm), diambil dari entri terbaru pada riwayat tinggi badan. 0.0 bila belum ada pengukuran yang tercatat."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_res_partner__weight
+#: model:ir.model.fields,help:ssi_partner_health.field_res_users__weight
+msgid ""
+"Latest recorded weight (kg), taken from the most recent entry in the weight "
+"history. 0.0 if no measurement is recorded."
+msgstr "Berat badan terakhir yang tercatat (kg), diambil dari entri terbaru pada riwayat berat badan. 0.0 bila belum ada pengukuran yang tercatat."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_body_measurement_mixin__value
+msgid "Measured value. Must be greater than zero."
+msgstr "Nilai hasil pengukuran. Harus lebih besar dari nol."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__medication_id
+msgid "Medication"
+msgstr "Obat"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_medication__medication_id
+msgid "Medication the contact is taking."
+msgstr "Obat yang sedang dikonsumsi kontak."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__medication_ids
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_users__medication_ids
+#: model_terms:ir.ui.view,arch_db:ssi_partner_health.res_partner_view_form
+msgid "Medications"
+msgstr "Obat-obatan"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_res_partner__medication_ids
+#: model:ir.model.fields,help:ssi_partner_health.field_res_users__medication_ids
+msgid "Medications recorded for this contact."
+msgstr "Obat-obatan yang tercatat untuk kontak ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_allergy__severity__mild
+msgid "Mild"
+msgstr "Ringan"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_allergy__severity__moderate
+msgid "Moderate"
+msgstr "Sedang"
+
+#. module: ssi_partner_health
+#: code:addons/ssi_partner_health/models/partner_allergy.py:0
+#, python-format
+msgid "No duplicate allergen"
+msgstr "Alergen tidak boleh ganda"
+
+#. module: ssi_partner_health
+#: code:addons/ssi_partner_health/models/partner_health_provider.py:0
+#, python-format
+msgid "No duplicate provider"
+msgstr "Penyedia layanan tidak boleh ganda"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_allergy__note
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_disease_history__note
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_health_provider__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_medication__frequency__od
+msgid "Once a day"
+msgstr "Sekali sehari"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__is_ongoing
+msgid "Ongoing"
+msgstr "Masih Berlangsung"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_medication__route__oral
+msgid "Oral"
+msgstr "Oral"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_medication__frequency__other
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_medication__route__other
+msgid "Other"
+msgstr "Lainnya"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_allergy__partner_id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_disease_history__partner_id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_head_circumference__partner_id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_health_provider__partner_id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_height__partner_id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__partner_id
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_weight__partner_id
+msgid "Partner"
+msgstr "Mitra"
+
+#. module: ssi_partner_health
+#: model:ir.model,name:ssi_partner_health.model_partner_allergy
+msgid "Partner Allergy"
+msgstr "Alergi Mitra"
+
+#. module: ssi_partner_health
+#: model:ir.model,name:ssi_partner_health.model_partner_disease_history
+msgid "Partner Disease History"
+msgstr "Riwayat Penyakit Mitra"
+
+#. module: ssi_partner_health
+#: model:ir.model,name:ssi_partner_health.model_partner_head_circumference
+msgid "Partner Head Circumference"
+msgstr "Lingkar Kepala Mitra"
+
+#. module: ssi_partner_health
+#: model:res.groups,name:ssi_partner_health.partner_health_group
+msgid "Partner Health"
+msgstr "Kesehatan Mitra"
+
+#. module: ssi_partner_health
+#: model:ir.model,name:ssi_partner_health.model_partner_health_provider
+msgid "Partner Health Provider"
+msgstr "Penyedia Layanan Kesehatan Mitra"
+
+#. module: ssi_partner_health
+#: model:ir.model,name:ssi_partner_health.model_partner_height
+msgid "Partner Height"
+msgstr "Tinggi Badan Mitra"
+
+#. module: ssi_partner_health
+#: model:ir.model,name:ssi_partner_health.model_partner_medication
+msgid "Partner Medication"
+msgstr "Obat Mitra"
+
+#. module: ssi_partner_health
+#: model:ir.model,name:ssi_partner_health.model_partner_weight
+msgid "Partner Weight"
+msgstr "Berat Badan Mitra"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_health_provider__provider_id
+msgid "Provider"
+msgstr "Penyedia Layanan"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_allergy__reaction_ids
+msgid "Reactions"
+msgstr "Reaksi"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_health_provider__role_id
+msgid "Role"
+msgstr "Peran"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__route
+msgid "Route"
+msgstr "Rute Pemberian"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_health_provider__sequence
+msgid "Sequence"
+msgstr "Urutan"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_allergy__severity__severe
+msgid "Severe"
+msgstr "Berat"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_allergy__severity
+msgid "Severity"
+msgstr "Tingkat Keparahan"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_allergy__severity
+msgid "Severity of the allergic reaction."
+msgstr "Tingkat keparahan reaksi alergi."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_health_provider__date_start
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_medication__date_start
+msgid "Start Date"
+msgstr "Tanggal Mulai"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_health_provider__provider_id
+msgid "The health care provider contact (physician or facility)."
+msgstr "Kontak penyedia layanan kesehatan (dokter atau fasilitas)."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_medication__frequency__tds
+msgid "Three times a day"
+msgstr "Tiga kali sehari"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_medication__route__topical
+msgid "Topical"
+msgstr "Topikal"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields.selection,name:ssi_partner_health.selection__partner_medication__frequency__bd
+msgid "Twice a day"
+msgstr "Dua kali sehari"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_body_measurement_mixin__value
+msgid "Value"
+msgstr "Nilai"
+
+#. module: ssi_partner_health
+#: model_terms:ir.ui.view,arch_db:ssi_partner_health.res_partner_view_form
+msgid "Weight"
+msgstr "Berat Badan"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_partner_weight__value
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__weight
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_users__weight
+msgid "Weight (kg)"
+msgstr "Berat Badan (kg)"
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_res_partner__weight_ids
+#: model:ir.model.fields,help:ssi_partner_health.field_res_users__weight_ids
+msgid "Weight measurement history of this contact."
+msgstr "Riwayat pengukuran berat badan kontak ini."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,help:ssi_partner_health.field_partner_weight__value
+msgid "Weight measurement in kilograms. Must be greater than zero."
+msgstr "Hasil pengukuran berat badan dalam kilogram. Harus lebih besar dari nol."
+
+#. module: ssi_partner_health
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_partner__weight_ids
+#: model:ir.model.fields,field_description:ssi_partner_health.field_res_users__weight_ids
+msgid "Weights"
+msgstr "Riwayat Berat Badan"
